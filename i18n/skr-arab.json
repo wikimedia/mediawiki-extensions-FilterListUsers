@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"filterlistusers-desc": "[[Special:ListUsers|ورتݨ آلیاں دی فہرست]] توں او ورتݨ آلے چھݨ ݙیندے جیندے سدھار کائنی کیتے",
+	"listusers-showall": "سارے ورتن آلے وکھاوو، انہاں سمیت جنہاں دیاں 5 توں گھٹ ترمیماں ہن",
+	"action-viewallusers": "ورتن آلا لسٹ وچ سارے ورتن آلے ݙیکھو",
+	"right-viewallusers": "[[Special:ListUsers|ورتن آلیاں دی لسٹ]] وچ سارے ورتن آلے ویکھو"
+}
